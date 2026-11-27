@@ -4,7 +4,7 @@
 
 [![Licença: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) ![Grátis](https://img.shields.io/badge/price-free-brightgreen)
 
-Flutter Travel é um template gratuito de viagens e reservas construído com Flutter 3.44 e Material 3. São 8 telas com tema claro e escuro cobrindo o fluxo da viagem, da descoberta ao voucher: explorar com destinos e experiências, página do destino, lista de hotéis com filtros de preço e estrelas, página do hotel com comodidades e mapa desenhado em CustomPaint, formulário de reserva com datas e hóspedes, voucher com QR Code, lista de viagens e perfil com status de fidelidade. A navegação combina um shell de 4 abas com rotas empilhadas do go_router. Todos os dados são mocks locais, então o app roda sem backend, e os serviços http indicam onde uma API real entraria. Faz parte da faixa gratuita do catálogo [template.dev.br](https://template.dev.br).
+Flutter Travel é um template gratuito de viagens e reservas construído com Flutter 3.44 e Material 3. São 8 telas com tema claro e escuro cobrindo o fluxo da viagem, da descoberta ao voucher: explorar com destinos e experiências, página do destino, lista de hotéis com filtros de preço e estrelas, página do hotel com comodidades e mapa desenhado em CustomPaint, formulário de reserva com datas e hóspedes, voucher com QR Code, lista de viagens e perfil com status de fidelidade. A navegação combina um shell de 4 abas com rotas empilhadas do go_router. Todos os dados são mocks locais, então o app roda sem backend, e os serviços http indicam onde uma API real entraria.
 
 ## Telas
 
@@ -107,13 +107,9 @@ As datas são formatadas com `intl` no locale pt_BR; o `main.dart` chama `initia
 
 MVVM com provider. Cada tela tem um view model `ChangeNotifier` em `lib/ui/features/<feature>/view_models/`, criado com `ChangeNotifierProvider` nas definições de rota em `lib/core/router.dart`. Os view models leem dos repositórios em `lib/data/repositories/`, que retornam dados mock através dos serviços em `lib/data/services/`.
 
-## Apoie o projeto
-
-Este template é gratuito e tem licença MIT. As doações mantêm os templates gratuitos atualizados a cada versão nova do Flutter: https://template.dev.br/doar?template=flutter-travel
-
 ## Mais templates
 
-O catálogo completo, com templates grátis e premium, está em https://template.dev.br.
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
